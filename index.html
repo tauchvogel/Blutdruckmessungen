@@ -1,5 +1,5 @@
 <!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Blutdruck SBM 69</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><meta name="theme-color" content="#c0392b"><title>Blutdruck SBM 69</title>
 <style>body{font:16px system-ui;max-width:800px;margin:auto;padding:16px}button{font:inherit;padding:10px 14px;margin:0 4px 8px 0}table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #ccc;padding:6px;text-align:left}.h{color:#c00;font-weight:bold}input{font:inherit;width:100%;box-sizing:border-box}td{vertical-align:top}.p{display:none}#tage label{display:inline-block;margin:0 12px 8px 0}#tage input{width:auto}
 @media print{button,#s,#tage,.n,td input{display:none}.p{display:inline;white-space:normal;overflow-wrap:anywhere}tr.aus{display:none}}</style>
 <h1>Blutdruck SBM 69</h1>
@@ -70,4 +70,5 @@ $('i').onclick=()=>$('f').click();
 $('f').onchange=async ev=>{const file=ev.target.files[0];if(!file)return;readCsv(await file.text()).forEach(add);$('s').textContent=data.length+' Messungen gespeichert.';ev.target.value=''};
 $('d').onclick=()=>print();
 show();
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js');
 </script></html>
